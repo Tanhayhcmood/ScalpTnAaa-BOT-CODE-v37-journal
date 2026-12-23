@@ -1,0 +1,21 @@
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=h1_trend_gate timeframe=H1 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  INFO      HTF context updated: H4=1 D1=1
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=entry timeframe=M5 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  WARNING   [M5] Skipping entry — higher-timeframe SL ATR (M5) unavailable: initial
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=h1_trend_gate timeframe=H1 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  INFO      HTF context updated: H4=1 D1=1
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=entry timeframe=M5 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  WARNING   [M5] Skipping entry — higher-timeframe SL ATR (M5) unavailable: initial
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=h1_trend_gate timeframe=H1 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  INFO      HTF context updated: H4=1 D1=1
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=entry timeframe=M5 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  WARNING   [M5] Skipping entry — higher-timeframe SL ATR (M5) unavailable: initial
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=h1_trend_gate timeframe=H1 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  INFO      HTF context updated: H4=1 D1=1
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=entry timeframe=M5 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  WARNING   [M5] Skipping entry — higher-timeframe SL ATR (M5) unavailable: initial
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=h1_trend_gate timeframe=H1 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  INFO      HTF context updated: H4=1 D1=1
+2026-12-23 14:06:42  INFO      CANDLE_HISTORY source=entry timeframe=M5 returned=300 first=2026-12-22T13:01:00 last=2026-12-23T13:56:00
+2026-12-23 14:06:42  WARNING   [M5] Skipping entry — higher-timeframe SL ATR (M5) unavailable: initial
+2026-12-23 14:06:42  WARNING   Trailing baseline for ticket=7 has no recoverable original R; allowing chandelier only (current SL is not a risk baseline).

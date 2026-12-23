@@ -1,0 +1,10 @@
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.330873+00:00","allowed":false,"stage":"EVALUATING","reasons":["Evaluating live entry gates for M5"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.333910+00:00","allowed":false,"stage":"SL_ATR_DATA_UNAVAILABLE","reasons":["initial"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.335658+00:00","allowed":false,"stage":"EVALUATING","reasons":["Evaluating live entry gates for M5"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.336034+00:00","allowed":false,"stage":"SL_ATR_DATA_UNAVAILABLE","reasons":["initial"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.337683+00:00","allowed":false,"stage":"EVALUATING","reasons":["Evaluating live entry gates for M5"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.338020+00:00","allowed":false,"stage":"SL_ATR_DATA_UNAVAILABLE","reasons":["initial"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.340156+00:00","allowed":false,"stage":"EVALUATING","reasons":["Evaluating live entry gates for M5"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.340564+00:00","allowed":false,"stage":"SL_ATR_DATA_UNAVAILABLE","reasons":["initial"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.342169+00:00","allowed":false,"stage":"EVALUATING","reasons":["Evaluating live entry gates for M5"],"hour_utc":14,"bar_time":null}
+{"v":1,"kind":"DECISION","ts":"2026-12-23T14:06:42.342554+00:00","allowed":false,"stage":"SL_ATR_DATA_UNAVAILABLE","reasons":["initial"],"hour_utc":14,"bar_time":null}
